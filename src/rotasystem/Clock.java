@@ -244,7 +244,11 @@ String [] Clocked = new String[2];
     }//GEN-LAST:event_ButtonCalenderActionPerformed
 
     private void ButtonTimeAwayActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_ButtonTimeAwayActionPerformed
-        // TODO add your handling code here:
+        
+        TimeAway timeAway = new TimeAway();
+        timeAway.setVisible(true);
+        this.setVisible(false);
+        
     }//GEN-LAST:event_ButtonTimeAwayActionPerformed
 
     private void ButtonClockActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_ButtonClockActionPerformed

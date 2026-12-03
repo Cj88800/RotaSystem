@@ -69,6 +69,8 @@ public class UsefulFunctions {
         }
     }
     
+    
+    
     /**
      *
      */
@@ -82,6 +84,35 @@ public class UsefulFunctions {
         
     }
     
+    public int GetPaySlip(String FileName, String Seperator, String employID) throws FileNotFoundException, IOException{
+        // Array lay out in file is employID, First Name, othernames, HourlyPayed, HoursWorked 
+        
+        FileReader fr = new FileReader(FileName);
+        BufferedReader br = new BufferedReader(fr);
+      
+            String line;
+            String finalV ="";
+            
+            while ((line=br.readLine()) !=null){
+                finalV = line;
+                String [] File = finalV.split(Seperator);
+                if(employID.equals(File[0])){
+                   
+                        int HoursWorked  = Integer.parseInt(File[4]); 
+                        int PayedHourly  = Integer.parseInt(File[5]); 
+                        int  TotalPayed; 
+
+
+                        // Calcalted how much should get payed
+                        TotalPayed = HoursWorked*PayedHourly;
+                        return TotalPayed;
+
+                }
+            }
+            
+        return -1;
+        
+    }
     
     
     

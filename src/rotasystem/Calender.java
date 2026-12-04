@@ -50,9 +50,11 @@ String [] Clocked = new String[2];
         BottomPanel.setForeground(new java.awt.Color(255, 255, 255));
 
         filler1.setBackground(new java.awt.Color(255, 255, 255));
+        filler1.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(255, 255, 255), 1, true));
         filler1.setForeground(new java.awt.Color(255, 255, 255));
 
         filler2.setBackground(new java.awt.Color(255, 255, 255));
+        filler2.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(255, 255, 255), 1, true));
         filler2.setForeground(new java.awt.Color(255, 255, 255));
 
         filler3.setBackground(new java.awt.Color(255, 255, 255));

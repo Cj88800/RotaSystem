@@ -367,7 +367,7 @@ public class Home extends javax.swing.JFrame {
          
     }
     
-    txtNextPayday.setText(payment);
+    
        
     
     private void ButtonClockActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_ButtonClockActionPerformed
